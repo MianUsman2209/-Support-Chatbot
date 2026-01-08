@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Data
+chat_history.csv
+chat_logs.csv
+
+# IDE
+.vscode/
+.idea/
+.gemini/
